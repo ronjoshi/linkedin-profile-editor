@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx eslint *)",
+      "Bash(python3 -c \"import sys, json; d=json.load\\(sys.stdin\\); print\\('source:', d.get\\('source'\\)\\); print\\('warning:', d.get\\('warning'\\)\\); print\\('fullName:', d['profile'].get\\('fullName'\\)\\); print\\('headline:', d['profile'].get\\('headline'\\)[:100]\\)\")",
+      "Bash(cp /tmp/test_extract.mjs /Users/ronjoshi/fonzi-interview/test_extract.mjs)",
+      "Bash(node --env-file=.env.local test_extract.mjs)",
+      "Bash(python3 -c ' *)",
+      "Bash(git check-ignore *)"
+    ]
+  }
+}
